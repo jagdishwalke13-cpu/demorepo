@@ -1,0 +1,30 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" rx="32" fill="#071A4B"/>
+  <rect x="40" y="40" width="1120" height="550" rx="28" fill="url(#paint0_linear)"/>
+  <circle cx="973" cy="135" r="124" fill="#60A5FA" fill-opacity="0.18"/>
+  <circle cx="1032" cy="473" r="172" fill="#1D4ED8" fill-opacity="0.25"/>
+  <circle cx="172" cy="516" r="156" fill="#38BDF8" fill-opacity="0.12"/>
+  <rect x="96" y="102" width="182" height="182" rx="36" fill="#EFF6FF" fill-opacity="0.12"/>
+  <path d="M150 234C150 205.281 173.281 182 202 182H204.083C221.214 182 237.242 190.429 246.926 204.553L269.479 237.446C275.532 246.276 285.561 251.553 296.267 251.553H336C357.539 251.553 375 269.014 375 290.553V291C375 301.493 366.493 310 356 310H171C159.402 310 150 300.598 150 289V234Z" fill="#FFFFFF"/>
+  <circle cx="205" cy="314" r="31" fill="#0A1F5C"/>
+  <circle cx="321" cy="314" r="31" fill="#0A1F5C"/>
+  <circle cx="205" cy="314" r="13" fill="#93C5FD"/>
+  <circle cx="321" cy="314" r="13" fill="#93C5FD"/>
+  <path d="M250 145L278 176H264V224H236V176H222L250 145Z" fill="#FACC15"/>
+  <text x="96" y="372" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700">
+    Aditya Motor Insurance Services
+  </text>
+  <text x="96" y="447" fill="#DBEAFE" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="600">
+    Compare plans, renew policies, and find cashless garages across India.
+  </text>
+  <text x="96" y="512" fill="#BFDBFE" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" letter-spacing="3">
+    DRIVE SAFE. STAY COVERED.
+  </text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="120" y1="78" x2="1095" y2="583" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A1F5C"/>
+      <stop offset="0.56" stop-color="#1D4ED8"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+</svg>

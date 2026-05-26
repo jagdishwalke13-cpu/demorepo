@@ -1,0 +1,6 @@
+{
+  "name": "Aditya Motor Insurance Services",
+  "description": "Premium motor vehicle insurance in India. Drive Safe. Stay Covered. Instant custom quotes, quick claims, digital vault, and mock VAHAN lookup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

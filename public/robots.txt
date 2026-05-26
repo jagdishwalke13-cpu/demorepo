@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /login
+Disallow: /register
+Disallow: /verify-email
+Disallow: /forgot-password
+Disallow: /auth
+Disallow: /checkout/payout-failure
+Disallow: /api/
+
+Sitemap: https://adityamotor.in/sitemap.xml
